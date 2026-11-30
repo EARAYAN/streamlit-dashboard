@@ -2,7 +2,8 @@
 
 A modern, interactive analytics dashboard built with **Streamlit**, **Plotly**, and **Pandas** — showcasing executive KPIs, sales performance, user behavior, geographic insights, and revenue forecasting.
 
-![Dashboard Screenshot](https://via.placeholder.com/1200x600.png?text=Dashboard+Screenshot+Here)  
+<img width="1440" height="900" alt="dashboard_screenshot" src="https://github.com/user-attachments/assets/9ea53ad6-b9eb-4e0d-9ba4-019821cba0d6" />
+
 
 
 ## ✨ Features
